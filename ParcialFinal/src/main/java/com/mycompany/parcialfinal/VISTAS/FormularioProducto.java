@@ -26,6 +26,8 @@ public class FormularioProducto extends JFrame{
         setLocationRelativeTo(null);
         
         // inicializar componentes y añadir...
+        btnGuardar =new JButton("Guardar");
+        btnConsultar =new JButton("Consultar");
         btnGuardar.addActionListener(e -> guardarProducto());
         btnConsultar.addActionListener(e -> consultarProductos());
         setVisible(true);
