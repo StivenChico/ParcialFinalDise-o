@@ -9,10 +9,11 @@ package com.mycompany.parcialfinal.VISTAS;
  * @author estudiante
  */
 import com.mycompany.parcialfinal.CONEXIONES.conexionBaseDatos;
+import java.awt.GridLayout;
 import javax.swing.*;
-import java.awt.*;
+//import java.awt.*;
 import java.sql.*;
-//import java.util.*;
+import java.util.*;
 public class FormularioPedido extends JFrame{
     private JTextField txtIdCliente;
     private JTextField txtProductoId, txtCantidad;

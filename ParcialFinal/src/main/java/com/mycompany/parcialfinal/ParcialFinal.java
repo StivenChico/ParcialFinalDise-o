@@ -5,6 +5,7 @@
 package com.mycompany.parcialfinal;
 
 import com.mycompany.parcialfinal.CONEXIONES.TestConexion;
+import com.mycompany.parcialfinal.VISTAS.*;
 
 /**
  *
@@ -13,7 +14,9 @@ import com.mycompany.parcialfinal.CONEXIONES.TestConexion;
 public class ParcialFinal {
 
     public static void main(String[] args) {
-       
+       javax.swing.SwingUtilities.invokeLater(()->{
+        new LoginRol();
+    });
        
     }
 }
