@@ -10,4 +10,12 @@
         <maven.compiler.release>24</maven.compiler.release>
         <exec.mainClass>com.mycompany.parcialfinal.ParcialFinal</exec.mainClass>
     </properties>
+        <dependencies>
+        <!-- ✅ Driver JDBC para SQL Server -->
+        <dependency>
+            <groupId>com.microsoft.sqlserver</groupId>
+            <artifactId>mssql-jdbc</artifactId>
+            <version>12.6.1.jre11</version> <!-- usa jre8 / jre11 / jre17 según tu Java -->
+        </dependency>
+    </dependencies> 
 </project>

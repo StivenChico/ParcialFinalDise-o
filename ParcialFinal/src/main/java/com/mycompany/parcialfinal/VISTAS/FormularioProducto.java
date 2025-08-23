@@ -17,6 +17,7 @@ import java.sql.*;
 public class FormularioProducto extends JFrame{
     private JButton btnGuardar;
     private JButton btnConsultar;
+    private JTextArea areaConsulta;
     public FormularioProducto() {
         setTitle("Productos - MegigiWorld");
         setSize(400, 450);
