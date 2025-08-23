@@ -4,6 +4,8 @@
 
 package com.mycompany.parcialfinal;
 
+import com.mycompany.parcialfinal.CONEXIONES.TestConexion;
+
 /**
  *
  * @author estudiante
@@ -11,6 +13,6 @@ package com.mycompany.parcialfinal;
 public class ParcialFinal {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        TestConexion test = new TestConexion();
     }
 }
