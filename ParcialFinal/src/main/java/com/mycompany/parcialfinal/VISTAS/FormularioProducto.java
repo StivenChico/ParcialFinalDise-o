@@ -15,6 +15,8 @@ import java.awt.*;
 import java.sql.*;
 
 public class FormularioProducto extends JFrame{
+    private JButton btnGuardar;
+    private JButton btnConsultar;
     public FormularioProducto() {
         setTitle("Productos - MegigiWorld");
         setSize(400, 450);
@@ -43,7 +45,7 @@ public class FormularioProducto extends JFrame{
 
     private void consultarProductos() {
         areaConsulta.setText("");
-        try (Connection conn = ConexionDB.obtenerConexion()) {
+        try (Connection conn = conexionBaseDatos.obtenerConexion()) {
             Statement stmt = conn.createStatement();
             ResultSet rs = stmt.executeQuery("SELECT * FROM Producto");
             while (rs.next()) {
