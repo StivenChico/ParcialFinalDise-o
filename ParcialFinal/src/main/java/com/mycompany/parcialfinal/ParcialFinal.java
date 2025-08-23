@@ -13,6 +13,7 @@ import com.mycompany.parcialfinal.CONEXIONES.TestConexion;
 public class ParcialFinal {
 
     public static void main(String[] args) {
-        TestConexion test = new TestConexion();
+       
+       
     }
 }
